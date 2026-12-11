@@ -1,0 +1,14 @@
+Eng yaxshi model: Logistik regressiya
+
+                 precision    recall  f1-score   support
+
+         Yurish      0.943     0.994     0.968       496
+Zinadan chiqish      0.955     0.947     0.951       471
+Zinadan tushish      0.990     0.936     0.962       420
+       O'tirish      0.968     0.876     0.920       491
+         Turish      0.890     0.974     0.930       532
+         Yotish      0.998     0.993     0.995       537
+
+       accuracy                          0.955      2947
+      macro avg      0.957     0.953     0.954      2947
+   weighted avg      0.956     0.955     0.954      2947
